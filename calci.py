@@ -8,3 +8,7 @@ import sklearn as sk
 =======
 import datetime as dt
 >>>>>>> feature1
+code 1 added by feature
+code 2 added by feature
+code 1 added by main
+code 2 added by main
